@@ -12,7 +12,7 @@ for i in range (n):
     x=int(input(f"a[{i}]"))
     a.append(x)
 
-sum=0
+sum=0                      
 
 for i in a:
     sum=sum+i
